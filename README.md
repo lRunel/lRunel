@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://shubhamrchowta.pages.dev">
-    <img src="./assets/header.svg" alt="Shubham R Chowta — Systems, AI Agent Safety & Distributed Deep Learning" width="100%" />
+    <img src="./assets/header.svg" alt="Shubham R Chowta: Systems, AI Agent Safety & Distributed Deep Learning" width="100%" />
   </a>
 </p>
 
@@ -8,39 +8,39 @@
   <a href="https://shubhamrchowta.pages.dev/os.html"><img src="https://img.shields.io/badge/Boot_RuneOS_(Live_Wasm_Kernel)-2563eb?style=for-the-badge" alt="Boot RuneOS"></a>
   <a href="https://shubhamrchowta.pages.dev"><img src="https://img.shields.io/badge/Portfolio_%26_Case_Studies-0f172a?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/shubham-chowta"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:shubhamchowt@gmail.com"><img src="https://img.shields.io/badge/shubhamchowt%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:shubhamchouta@gmail.com"><img src="https://img.shields.io/badge/shubhamchouta%40gmail.com-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
 
-I engineer **low-level systems**, **verifiable AI infrastructure**, and **resource-constrained machine learning pipelines**—from a monolithic C kernel compiled to WebAssembly that runs my portfolio as a real desktop OS, to formal Cedar authorization gates sitting between autonomous AI agents and production AWS accounts.
+I build low-level systems, AI agent guardrails, and ML pipelines: a monolithic C99 kernel compiled to WebAssembly, an offline C++17 and INT8 ONNX PII firewall for MCP tool traffic, and formal Cedar authorization gates sitting between autonomous AI agents and AWS.
 
 ### Flagship Engineering
 
-| System | What Makes It Interesting | Links |
+| System | Summary | Links |
 | :--- | :--- | :--- |
-| **Lockstep Recall (`AWSolotl`)** | **5-gate AI safety & reliability control plane on AWS.** Enforces 12 formal **Cedar** invariants (`INV-01`–`INV-12`) + signed postmortem-derived rules prior to agent execution (`20/20` unsafe plans blocked, `0/19` false positives, `<300ms` p95 gate latency, `250+` automated tests). Uses incident-scoped STS `ExecRole` brokering, MAD z-score trace anomaly triage, and hash-chained DynamoDB/S3 WORM audit ledgers across **6 AWS CDK stacks**. | [Code](https://github.com/lRunel/AWSolotl) · [Design](https://shubhamrchowta.pages.dev/projects/awsolotl/) |
-| **RuneOS** | **Monolithic C99 kernel compiled to WebAssembly.** Implements Process Control Blocks (PCBs), a cooperative round-robin scheduler, 12 POSIX-style syscalls (`SPAWN`, `REAP`, `READ`, `WRITE`, `CHDIR`, …), and an in-memory tree VFS exposing live `/proc` and `/kernel/state` pseudo-filesystems to a vanilla JS window manager. | [Boot OS](https://shubhamrchowta.pages.dev/os.html) · [Code](https://github.com/lRunel/portfolio-website-RuneOS) · [Docs](https://shubhamrchowta.pages.dev/projects/runeos/) |
-| **GEM** | **Framework-free multi-agent runtime.** Coordinates 6 concurrent local agents (Supervisor, Vision, Voice, Web, System, Knowledge) over a custom **JSON-over-Markdown Blackboard IPC** protocol (`create_blackboard_proxy()`), backed by 11-model fallback routing, `faster-whisper` STT, `openWakeWord`, `piper-tts`, and OpenCV vision. | [Code](https://github.com/lRunel/Gem) · [Design](https://shubhamrchowta.pages.dev/projects/gem/) |
-| **MCP Data Security** | **Runtime DLP & structural guardrails for Model Context Protocol servers.** Hybrid C++ scanner and Python inspection layer preventing sensitive payload exfiltration across MCP tool invocations *(active development)*. | [Code](https://github.com/lRunel/mcp-data-security) |
-| **Document Demystifier** | **Two-stage PDF/OCR & LLM analysis pipeline.** Attempts fast native stream extraction before falling back to OpenCV deskewing/thresholding + Tesseract OCR, paired with grounded clause and risk extraction. | [Live App](https://documentdemitsyfier.vercel.app) · [Code](https://github.com/lRunel/document-demystifier) |
-| **Numerical Methods Workbench** | **Interactive scientific computing suite** implementing root-finding, interpolation, numerical integration, and ODE solvers with step-by-step convergence diagnostics. | [Code](https://github.com/lRunel/Numerical-Methods-Calculator) |
+| **StructGuard (`mcp-data-security`)** | Offline PII and secret firewall for MCP and LangGraph tool calls. Combines a C++17 pybind11 scanner (Unicode offsets + Shannon entropy) with a 4-layer INT8 ONNX DeBERTa-v3 model and a reversible TTL vault. Runs in `4.08 ms` median (`8.45 ms` p99) on CPU at `272.2 MB` RAM, cutting false positives from `35.16%` (Microsoft Presidio with spaCy NER) to `0.26%` (`0.9844` F1) on a 100-case adversarial suite, with `0.84%` FPR and documented OOD limits (`FAILURE_MODES.md`) on 24 unseen MCP schemas. | [Code](https://github.com/lRunel/mcp-data-security) |
+| **Lockstep Recall (`AWSolotl`)** | 5-gate AI safety and reliability control plane on AWS. Enforces 12 Cedar invariants (`INV-01` through `INV-12`) plus signed postmortem rules before agent execution (`20/20` unsafe plans blocked, `0/19` false positives, `<300 ms` p95 Gate 2 latency, `262` passing tests). Uses incident-scoped STS `ExecRole` brokering, MAD z-score trace triage, and hash-chained DynamoDB/S3 WORM audit ledgers across 6 AWS CDK stacks. | [Code](https://github.com/lRunel/AWSolotl) · [Design](https://shubhamrchowta.pages.dev/projects/awsolotl/) |
+| **RuneOS** | Monolithic C99 kernel compiled to WebAssembly. Implements Process Control Blocks (PCBs), a cooperative round-robin scheduler, 12 syscalls (`SPAWN`, `REAP`, `READ`, `WRITE`, `CHDIR`, ...), and an in-memory tree VFS exposing live `/proc` and `/kernel/state` pseudo-filesystems to a vanilla JS window manager. | [Boot OS](https://shubhamrchowta.pages.dev/os.html) · [Code](https://github.com/lRunel/portfolio-website-RuneOS) · [Docs](https://shubhamrchowta.pages.dev/projects/runeos/) |
+| **GEM** | Framework-free local multi-agent runtime. Coordinates 5 sub-agents (Vision, Voice, Web/SearxNG, System, SQLite Knowledge) via a JSON blackboard protocol (`create_blackboard_proxy()`), backed by an 11-model fallback chain, `faster-whisper` STT, `openWakeWord`, `piper-tts`, and OpenCV vision. | [Code](https://github.com/lRunel/Gem) · [Design](https://shubhamrchowta.pages.dev/projects/gem/) |
+| **Document Demystifier** | Two-stage PDF/OCR and LLM analysis pipeline combining native text extraction with OpenCV deskewing/thresholding, Tesseract OCR, and clause risk extraction. | [Live App](https://documentdemitsyfier.vercel.app) · [Code](https://github.com/lRunel/document-demystifier) |
+| **Numerical Methods Workbench** | Scientific computing suite implementing root-finding, interpolation, numerical integration, and ODE solvers with step-by-step convergence diagnostics. | [Code](https://github.com/lRunel/Numerical-Methods-Calculator) |
 
 ---
 
-### Applied ML & Systems Research Highlights
+### Applied ML and Systems Research
 
-- **Resource-Constrained Deep Learning (Amazon ML Challenge):** Engineered an FP16 mixed-precision + gradient-accumulated PyTorch pipeline with chunked streaming under strict hardware limits (4 GB VRAM, 8 GB RAM)—cutting peak VRAM usage by **45%** and achieving an evaluation **F0.5 score of 99.16%** *(surpassing the 98.7% Top-100 benchmark)*.
-- **Heterogeneous Distributed Deep Learning *(Patent Filing in Progress)*:** Led a 4-engineer team designing a staleness-aware, Soft Actor-Critic (SAC) scheduled distributed training protocol across laptops and mobile nodes—reaching **94.07%** test accuracy within a 5-minute budget vs. **84.62%** synchronous FedAvg (**+9.45 pp**) while surviving **300+** thermal-throttling and disconnect events per session ([Distributed Worker Node](https://github.com/lRunel/worker)).
-- **Edge Vision Deployment:** Trained and quantized a **98.5%**-accurate disease-classification CNN to **TFLite** for offline mobile inference and benchmarked mobile-camera to UAV-drone domain shift (**91.3%** accuracy · [Case Study](https://shubhamrchowta.pages.dev/projects/arecanut/)).
+- **Heterogeneous Distributed Deep Learning (Patent Application Being Filed):** Led a 4-person team building a staleness-aware, Soft Actor-Critic (SAC) scheduled distributed PyTorch framework across 6 devices (3 laptops and 3 Android phones), reaching `94.07%` MNIST accuracy in a 5-minute budget vs. `84.62%` synchronous FedAvg (`94.36%` hand-tuned heuristic) ([Worker Node Repo](https://github.com/lRunel/worker)).
+- **Business Entity Resolution (Amazon ML Challenge):** Matched Indian business records against a 10M-candidate pool using RapidFuzz string features, building-number mismatch signals, and a fine-tuned bi-encoder with FAISS retrieval scored by LightGBM (`F0.5 0.985` on a 10k sample after fixing `-1.0` missing-value target leakage).
+- **On-Device Crop Diagnosis:** Led a 4-person team training a 9-class MobileNetV2 classifier on ~11k images (`99.95%` test accuracy) and quantizing to full-INT8 TFLite (`<100 ms` per image offline on React Native · [Case Study](https://shubhamrchowta.pages.dev/projects/arecanut/)).
 
 ---
 
 ### Technical Stack
 
 ```text
-Languages      C · C++ · Python · Java · SQL · JavaScript · Bash
-Systems        POSIX Syscalls · VFS · Process Scheduling · IPC · Linux (gdb, strace, systemd) · WebAssembly (Emscripten)
-AI / ML        PyTorch · CUDA / FP16 Optimization · Distributed Training · RL (SAC) · TFLite · Multi-Agent Systems · MCP
-Cloud & Infra  AWS (IAM, STS, CDK, S3 Object Lock, DynamoDB, CloudWatch) · Cedar Policy · FastAPI · Docker · Pytest
+Languages      C · C++17 (pybind11) · Python · Java · SQL · JavaScript · Bash
+Systems        POSIX Syscalls · VFS · Process Scheduling · IPC · Linux · WebAssembly (Emscripten)
+AI / ML        PyTorch · Transformers (DeBERTa-v3) · ONNX Runtime (INT8) · Distributed Training · RL (SAC) · TFLite · MCP
+Cloud & Infra  AWS (IAM, STS, CDK, ECS, S3 Object Lock, DynamoDB) · Cedar Policy · FastAPI · Docker · Pytest
 ```
